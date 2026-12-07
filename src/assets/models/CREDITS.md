@@ -1,0 +1,1 @@
+Torque Wrench (Bicycle Shop and Repair Cafe), https://3dassets.dev/assets/bicycle-shop-and-repair-cafe-torque-wrench-13c8777f — CC0 1.0 Universal. Representative showcase model, not an exact GEDORE product scan.

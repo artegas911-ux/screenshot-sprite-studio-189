@@ -10,33 +10,81 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as DinIsoFinderRouteImport } from './routes/din-iso-finder'
+import { Route as UeberGedoreRouteImport } from './routes/ueber-gedore'
+import { Route as WerkstattwagenRouteImport } from './routes/werkstattwagen'
+import { Route as WerkzeugeRouteImport } from './routes/werkzeuge'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DinIsoFinderRoute = DinIsoFinderRouteImport.update({
+  id: '/din-iso-finder',
+  path: '/din-iso-finder',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const UeberGedoreRoute = UeberGedoreRouteImport.update({
+  id: '/ueber-gedore',
+  path: '/ueber-gedore',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WerkstattwagenRoute = WerkstattwagenRouteImport.update({
+  id: '/werkstattwagen',
+  path: '/werkstattwagen',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WerkzeugeRoute = WerkzeugeRouteImport.update({
+  id: '/werkzeuge',
+  path: '/werkzeuge',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/din-iso-finder': typeof DinIsoFinderRoute
+  '/ueber-gedore': typeof UeberGedoreRoute
+  '/werkstattwagen': typeof WerkstattwagenRoute
+  '/werkzeuge': typeof WerkzeugeRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/din-iso-finder': typeof DinIsoFinderRoute
+  '/ueber-gedore': typeof UeberGedoreRoute
+  '/werkstattwagen': typeof WerkstattwagenRoute
+  '/werkzeuge': typeof WerkzeugeRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/din-iso-finder': typeof DinIsoFinderRoute
+  '/ueber-gedore': typeof UeberGedoreRoute
+  '/werkstattwagen': typeof WerkstattwagenRoute
+  '/werkzeuge': typeof WerkzeugeRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    '/' | '/din-iso-finder' | '/ueber-gedore' | '/werkstattwagen' | '/werkzeuge'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    '/' | '/din-iso-finder' | '/ueber-gedore' | '/werkstattwagen' | '/werkzeuge'
+  id:
+    | '__root__'
+    | '/'
+    | '/din-iso-finder'
+    | '/ueber-gedore'
+    | '/werkstattwagen'
+    | '/werkzeuge'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  DinIsoFinderRoute: typeof DinIsoFinderRoute
+  UeberGedoreRoute: typeof UeberGedoreRoute
+  WerkstattwagenRoute: typeof WerkstattwagenRoute
+  WerkzeugeRoute: typeof WerkzeugeRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +96,43 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/din-iso-finder': {
+      id: '/din-iso-finder'
+      path: '/din-iso-finder'
+      fullPath: '/din-iso-finder'
+      preLoaderRoute: typeof DinIsoFinderRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ueber-gedore': {
+      id: '/ueber-gedore'
+      path: '/ueber-gedore'
+      fullPath: '/ueber-gedore'
+      preLoaderRoute: typeof UeberGedoreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/werkstattwagen': {
+      id: '/werkstattwagen'
+      path: '/werkstattwagen'
+      fullPath: '/werkstattwagen'
+      preLoaderRoute: typeof WerkstattwagenRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/werkzeuge': {
+      id: '/werkzeuge'
+      path: '/werkzeuge'
+      fullPath: '/werkzeuge'
+      preLoaderRoute: typeof WerkzeugeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  DinIsoFinderRoute: DinIsoFinderRoute,
+  UeberGedoreRoute: UeberGedoreRoute,
+  WerkstattwagenRoute: WerkstattwagenRoute,
+  WerkzeugeRoute: WerkzeugeRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

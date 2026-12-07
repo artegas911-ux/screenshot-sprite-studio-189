@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Storefront architecture
+- Keep the demo catalog, filtering and gross-price VAT/promo calculations in the pure shop catalog module so the rules remain testable without React.
+- Content pages share the storefront, while each public URL owns its page mode and metadata; this keeps navigation indexable without duplicating the shop.
+- Keep the 3D showcase lazy-loaded behind ClientOnly so the storefront remains server-renderable and WebGL loads only when requested.
+- Cart and simulated orders live in the current storefront session only; no real payments, shipping or persistent accounts are represented.
