@@ -1,26 +1,30 @@
-# Screenshot Sprite Studio
+# GEDORE Automotive — Interactive Concept & Visual Marketing Prototype
 
-Implement exactly the screenshot and nothing else
+> **Disclaimer:** This is an independent portfolio & concept project created for application and demonstration purposes (`Bewerbung`). It is not an official product, website, or commercial offer of GEDORE Werkzeuge GmbH & Co. KG. All trademarks, brand names, and standards referenced belong to their respective owners.
 
-This project was built with [Lovable](https://lovable.dev).
+## Überblick (Overview)
 
-**Live app**: https://screenshot-sprite-studio-189.lovable.app
+An interactive B2C / prosumer landing page and product showcase tailored for **automotive enthusiasts, private mechanics, and independent workshop owners**. The concept bridges GEDORE's industrial heritage and strict technical standards with modern visual marketing, lightweight 3D interaction, standards-based filtering, and a simulated checkout & demo order flow.
 
-## Build with Lovable
+## Key Features
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/df25eaed-51a1-465f-b4ca-fb715b6e1b81).
+- **Brand-Aligned Visual System:** Combines deep industrial navy (`#003366`), technical red accents (`#E30613` inspired by *GEDORE red*), high-contrast light surfaces (`#F4F6F9`), and dark steel/anthracite sections (`#1E242B`).
+- **Interactive 3D Hero Showcase:** Mouse-responsive 3D showcase of an automotive tool (torque wrench / ratchet concept) with interactive specification callouts (e.g., steel alloy, release accuracy).
+- **Series Positioning (*GEDORE Blue* vs. *GEDORE red*):** Visual comparison presenting heavy-duty flagship tools alongside accessible everyday workshop essentials.
+- **DIN / ISO & Category Catalog Filtering:** Multi-dimensional filtering by tool category, technical standards (`DIN 3113`, `DIN EN ISO 6789`, `DIN 3122`, `VDE 1000V`), and series.
+- **Slide-Over Cart & Demo Order Flow:** Add/remove items, adjust quantities, calculate VAT (`19% MwSt.`), test a sample promo code (`WERKSTATT10`), generate a simulated order ID, and inspect a mock order status view.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## How It Was Built
 
-## Development
+Built iteratively in **Lovable** using a component-driven React + TypeScript + Tailwind CSS architecture:
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+1. **Prompt & Architecture Definition:** Structured the concept around a specific persona (private screwdrivers & tuning/garage owners) rather than a generic industrial catalog.
+2. **Design Tokens & Typography:** Defined semantic colors, surface hierarchy, and pairing of geometric sans-serif UI text with monospace styling for part numbers, DIN/ISO codes, and torque values.
+3. **Interactive State & Filtering:** Implemented client-side filtering state across categories, standards, and product lines, connected to a shared cart and demo-order state.
+4. **3D & Motion Polish:** Added lightweight 3D viewport interaction and subtle Framer Motion transitions to keep the interface responsive without heavy page bloat.
+5. **Iterative Refinement:** Refined copy, spacing, visual hierarchy, and edge cases (empty cart states, filter combinations, simulated order confirmation) through targeted prompt iterations.
 
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+## Scope & Limitations (Demo Concept)
+
+- **Mock Data & No Real Payments:** Product specs, pricing, stock/order statuses, and promo codes are simulated for demonstration purposes only.
+- **3D & Assets:** 3D elements and visual placeholders are lightweight web prototypes intended to demonstrate interaction patterns rather than CAD-accurate engineering models.
