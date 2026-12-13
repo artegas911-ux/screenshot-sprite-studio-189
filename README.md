@@ -28,3 +28,4 @@ Built iteratively in **Lovable** using a component-driven React + TypeScript + T
 
 - **Mock Data & No Real Payments:** Product specs, pricing, stock/order statuses, and promo codes are simulated for demonstration purposes only.
 - **3D & Assets:** 3D elements and visual placeholders are lightweight web prototypes intended to demonstrate interaction patterns rather than CAD-accurate engineering models.
+ **Live Demo:** https://screenshot-sprite-studio-189.lovable.app
